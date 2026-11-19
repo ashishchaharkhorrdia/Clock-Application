@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Prism Clock</string>
+    <string name="dream_service_label">Prism LED Focus Clock</string>
+    <string name="screensaver_mode_active">LOCKSCREEN &amp; SCREENSAVER ACTIVE</string>
+    <string name="exit_screensaver_hint">Double-tap anywhere or tap Exit to unlock HUD</string>
+    <string name="focus_session_active">FOCUS PROTOCOL ENGAGED</string>
+    <string name="focus_session_paused">FOCUS PROTOCOL STANDBY</string>
+    <string name="launch_screensaver">Launch Lockscreen / Saver</string>
+    <string name="system_screensaver_settings">System Screensaver</string>
+    <string name="tab_clock_hud">Clock HUD</string>
+    <string name="tab_focus_core">Focus Core</string>
+    <string name="tab_glass_lab">Glass &amp; LED Lab</string>
+</resources>

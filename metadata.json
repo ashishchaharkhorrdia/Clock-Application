@@ -1,0 +1,6 @@
+{
+  "name": "Prism Clock",
+  "description": "Futuristic LED & glassmorphic lockscreen clock, Android system screensaver (DreamService), and deep-work focus timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
